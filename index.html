@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevBartx — Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@300;400;700&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Progress bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Grid background -->
+    <div class="grid-bg"></div>
+
+    <!-- Floating code elements -->
+    <div class="float-el" style="left:5%;top:100%;animation-delay:0s;animation-duration:18s">&lt;DevBartx/&gt;</div>
+    <div class="float-el" style="left:15%;top:100%;animation-delay:3s;animation-duration:22s">const dev = true</div>
+    <div class="float-el" style="left:75%;top:100%;animation-delay:7s;animation-duration:16s">frontend.build()</div>
+    <div class="float-el" style="left:88%;top:100%;animation-delay:12s;animation-duration:20s">{ sharp: true }</div>
+
+    <!-- NAV -->
+    <nav>
+        <div class="nav-logo">Dev<span>Bartx</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-status">
+            <div class="status-dot"></div>
+            Available for work
+        </div>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#projects" onclick="toggleMenu()">Projects</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-glow2"></div>
+
+        <div class="hero-inner">
+            <div class="hero-tag">Frontend Developer · 3 Years XP</div>
+
+            <h1 class="hero-name">
+                Dev<span class="accent">Bartx</span><br>
+                <span class="outline">builds</span> sharp<br>
+                interfaces.
+            </h1>
+
+            <p class="hero-subtitle">
+                Crafting <span class="hl">fast, pixel-perfect</span> web experiences.<br>
+                From concept to deployment — clean code, sharp design.
+            </p>
+
+            <div class="hero-cta">
+                <a href="#projects" class="btn-primary">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                    View Projects
+                </a>
+                <a href="mailto:Adeotipeter434@gmail.com" class="btn-ghost">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="4" width="20" height="16" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    Hire Me
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-num">3<span>+</span></div>
+                    <div class="stat-label">Years experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">20<span>+</span></div>
+                    <div class="stat-label">Projects shipped</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">100<span>%</span></div>
+                    <div class="stat-label">Client satisfaction</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <div class="scroll-label">Scroll</div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-label reveal">About Me</div>
+        <h2 class="section-title reveal">Turning Ideas Into<br><span style="color:var(--accent)">Digital Reality</span>
+        </h2>
+
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <p>Hey — I'm <span class="acc">DevBartx</span>, a frontend developer with <span class="hl">3 years of
+                        experience</span> building modern web applications that look sharp and perform even sharper.</p>
+                <p>I specialize in crafting <span class="hl">immersive user interfaces</span>, clean component
+                    architecture, and buttery-smooth interactions that users actually enjoy using.</p>
+                <p>Whether it's a <span class="acc">SaaS product</span>, a business landing page, or a complex web app —
+                    I bring the same obsessive attention to detail and love for clean code to every project.</p>
+                <p>Based in Nigeria. Building for the <span class="hl">world.</span></p>
+            </div>
+            <div class="reveal">
+                <div
+                    style="font-size:0.65rem;letter-spacing:0.1em;color:var(--muted);text-transform:uppercase;margin-bottom:1rem;">
+                    Tech Stack</div>
+                <div class="skills-grid">
+                    <div class="skill-chip"><span class="dot"></span>React.js</div>
+                    <div class="skill-chip"><span class="dot"></span>Next.js</div>
+                    <div class="skill-chip"><span class="dot"></span>TypeScript</div>
+                    <div class="skill-chip"><span class="dot"></span>JavaScript</div>
+                    <div class="skill-chip"><span class="dot"></span>Tailwind CSS</div>
+                    <div class="skill-chip"><span class="dot"></span>CSS / SCSS</div>
+                    <div class="skill-chip"><span class="dot"></span>Framer Motion</div>
+                    <div class="skill-chip"><span class="dot"></span>Node.js</div>
+                    <div class="skill-chip"><span class="dot"></span>Git / GitHub</div>
+                    <div class="skill-chip"><span class="dot"></span>Figma</div>
+                    <div class="skill-chip"><span class="dot"></span>Vercel</div>
+                    <div class="skill-chip"><span class="dot"></span>REST APIs</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="section-label reveal">Selected Work</div>
+        <h2 class="section-title reveal">Projects That <span style="color:var(--accent)">Ship.</span></h2>
+
+        <div class="projects-grid">
+
+            <!-- Project 1: Dividend Sample -->
+            <div class="project-card reveal">
+                <div class="corner-tl"></div>
+                <div class="corner-br"></div>
+                <div class="project-iframe-wrap">
+                    <iframe src="https://dividend-sample.vercel.app/" loading="lazy" title="Dividend App"
+                        scrolling="no"></iframe>
+                    <div class="project-iframe-overlay"></div>
+                </div>
+                <div class="project-body">
+                    <div class="project-num">// 001</div>
+                    <div class="project-title">Dividend Dashboard</div>
+                    <p class="project-desc">A sleek financial web application for tracking and visualizing dividend
+                        investments with real-time data and clean UI components.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Finance</span>
+                        <span class="tag">Dashboard</span>
+                        <span class="tag">Charts</span>
+                    </div>
+                    <a href="https://dividend-sample.vercel.app/" target="_blank" class="project-link">
+                        View Live
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2: Samdoye Architects -->
+            <div class="project-card reveal">
+                <div class="corner-tl"></div>
+                <div class="corner-br"></div>
+                <div class="project-iframe-wrap">
+                    <iframe src="https://samdoye-architects.vercel.app/" loading="lazy" title="Samdoye Architects"
+                        scrolling="no"></iframe>
+                    <div class="project-iframe-overlay"></div>
+                </div>
+                <div class="project-body">
+                    <div class="project-num">// 002</div>
+                    <div class="project-title">Samdoye Architects</div>
+                    <p class="project-desc">A premium architecture firm website with elegant design, smooth scroll
+                        animations, and a portfolio showcase built to convert visitors into clients.</p>
+                    <div class="project-tags">
+                        <span class="tag">Next.js</span>
+                        <span class="tag">Architecture</span>
+                        <span class="tag">Portfolio</span>
+                        <span class="tag">Animation</span>
+                    </div>
+                    <a href="https://samdoye-architects.vercel.app/" target="_blank" class="project-link">
+                        View Live
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 3: E-Commerce (example) -->
+            <div class="project-card reveal">
+                <div class="corner-tl"></div>
+                <div class="corner-br"></div>
+                <div class="project-iframe-wrap"
+                    style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0e0e1a,#12121f);">
+                    <div style="text-align:center;padding:2rem;">
+                        <div style="font-size:3rem;margin-bottom:0.5rem;">🛒</div>
+                        <div style="font-family:'Syne',sans-serif;color:var(--white);font-size:1.1rem;font-weight:700;">
+                            E-Commerce Store</div>
+                        <div style="font-size:0.65rem;color:var(--muted);margin-top:0.3rem;">React · Stripe · Tailwind
+                        </div>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-num">// 003</div>
+                    <div class="project-title">ShopX — E-Commerce UI</div>
+                    <p class="project-desc">Full-featured e-commerce storefront with cart management, Stripe payments,
+                        and a fully responsive product catalog with filtering.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Stripe</span>
+                        <span class="tag">E-Commerce</span>
+                        <span class="tag">Tailwind</span>
+                    </div>
+                    <a href="#projects" class="project-link" style="color:var(--muted)">
+                        Coming Soon
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 4: SaaS Landing (example) -->
+            <div class="project-card reveal">
+                <div class="corner-tl"></div>
+                <div class="corner-br"></div>
+                <div class="project-iframe-wrap"
+                    style="display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0e0e1a,#12121f);">
+                    <div style="text-align:center;padding:2rem;">
+                        <div style="font-size:3rem;margin-bottom:0.5rem;">🚀</div>
+                        <div style="font-family:'Syne',sans-serif;color:var(--white);font-size:1.1rem;font-weight:700;">
+                            SaaS Landing Page</div>
+                        <div style="font-size:0.65rem;color:var(--muted);margin-top:0.3rem;">Next.js · Framer Motion
+                        </div>
+                    </div>
+                </div>
+                <div class="project-body">
+                    <div class="project-num">// 004</div>
+                    <div class="project-title">LaunchPad — SaaS Landing</div>
+                    <p class="project-desc">High-converting SaaS landing page with animated hero, feature sections,
+                        pricing tables, and CTA sections built with Next.js.</p>
+                    <div class="project-tags">
+                        <span class="tag">Next.js</span>
+                        <span class="tag">SaaS</span>
+                        <span class="tag">Landing</span>
+                        <span class="tag">Motion</span>
+                    </div>
+                    <a href="#projects" class="project-link" style="color:var(--muted)">
+                        Coming Soon
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="contact-inner">
+            <div class="section-label reveal">Get In Touch</div>
+
+            <div class="contact-grid">
+                <div class="reveal">
+                    <h2 class="contact-big">Let's build something <span class="acc">sharp.</span></h2>
+                    <p class="contact-sub">Open to freelance projects, collabs, and full-time opportunities. If you have
+                        an idea worth building — let's talk.</p>
+
+                    <div class="contact-links">
+                        <a href="mailto:Adeotipeter434@gmail.com" class="contact-link">
+                            <div class="contact-link-inner">
+                                <div class="contact-link-icon">✉</div>
+                                Adeotipeter434@gmail.com
+                            </div>
+                            <div class="contact-arrow">↗</div>
+                        </a>
+                        <a href="https://github.com/Peter22333" target="_blank" class="contact-link">
+                            <div class="contact-link-inner">
+                                <div class="contact-link-icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                                    </svg>
+                                </div>
+                                github.com/Peter22333
+                            </div>
+                            <div class="contact-arrow">↗</div>
+                        </a>
+                        <a href="https://tiktok.com/@buildwithbartzio" target="_blank" class="contact-link">
+                            <div class="contact-link-inner">
+                                <div class="contact-link-icon">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34l-.04-8.03a8.19 8.19 0 004.83 1.55V5.41a4.85 4.85 0 01-1.03-.72z" />
+                                    </svg>
+                                </div>
+                                @buildwithbartzio
+                            </div>
+                            <div class="contact-arrow">↗</div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="availability-card reveal">
+                    <div class="corner-tl"></div>
+                    <div class="corner-br"></div>
+                    <div class="avail-top">
+                        <div class="avail-badge">
+                            <div class="status-dot"></div>
+                            Open to opportunities
+                        </div>
+                    </div>
+                    <div
+                        style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:1.5rem;">
+                        Send a message</div>
+                    <div class="avail-form">
+                        <input type="text" placeholder="Your name" id="nameInput" />
+                        <input type="email" placeholder="Your email" id="emailInput" />
+                        <textarea placeholder="Tell me about your project..." id="msgInput"></textarea>
+                        <button class="btn-primary" onclick="handleSend()"
+                            style="width:100%;justify-content:center;cursor:none;">
+                            Send Message →
+                        </button>
+                        <div class="form-note" id="formNote">✓ Message received! I'll get back to you soon.</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-copy">© 2024 <span>DevBartx</span> · All rights reserved</div>
+        <div class="footer-built">Built with obsession · Deployed on Vercel</div>
+    </footer>
+     <script src="script.js"></script>
+</body>
+
+</html>
